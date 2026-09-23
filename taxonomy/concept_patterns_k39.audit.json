@@ -1,0 +1,27 @@
+{
+  "status": "coverage_probe_only",
+  "formal_use_allowed": false,
+  "source": "B:\\itemlized prototype\\outputs\\_obsolete_manual_taxonomy_granularity_20260825_000601\\concept_patterns_k35.json",
+  "num_families": 39,
+  "num_patterns": 557,
+  "pattern_vocabulary_identical": true,
+  "splits": {
+    "bag_accessory": {
+      "bags_luggage": 15,
+      "wearable_accessories": 14
+    },
+    "vehicle_water_air": {
+      "watercraft": 8,
+      "aircraft": 5
+    },
+    "animal_livestock_bird": {
+      "farm_animals": 9,
+      "birds": 4
+    },
+    "nature_vegetation": {
+      "trees_low_vegetation": 8,
+      "flowers_ornamental_plants": 10
+    }
+  },
+  "output": "B:\\itemlized prototype\\outputs\\llm_open_taxonomy\\pilot_partial_54pct\\concept_patterns_k39_same_vocab_probe.json"
+}

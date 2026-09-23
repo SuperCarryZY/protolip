@@ -1,0 +1,754 @@
+[
+  {
+    "name": "human_identity_role",
+    "patterns": [
+      "\\bperson\\b",
+      "\\bpeople\\b",
+      "\\bman\\b",
+      "\\bmen\\b",
+      "\\bwoman\\b",
+      "\\bwomen\\b",
+      "\\bboy\\b",
+      "\\bboys\\b",
+      "\\bgirl\\b",
+      "\\bgirls\\b",
+      "\\bchild\\b",
+      "\\bchildren\\b",
+      "\\bkid\\b",
+      "\\bkids\\b",
+      "\\bbaby\\b",
+      "\\bbabies\\b",
+      "\\badult\\b",
+      "\\badults\\b",
+      "\\bplayer\\b",
+      "\\bplayers\\b",
+      "\\bperformer\\b",
+      "\\bperformers\\b",
+      "\\bworker\\b",
+      "\\bworkers\\b",
+      "\\brider\\b",
+      "\\briders\\b",
+      "\\bskier\\b",
+      "\\bskiers\\b",
+      "\\bsurfer\\b",
+      "\\bsurfers\\b",
+      "\\bcyclist\\b",
+      "\\bcyclists\\b",
+      "\\btraveler\\b",
+      "\\btravelers\\b",
+      "\\btourist\\b",
+      "\\btourists\\b",
+      "\\bcrowd\\b",
+      "\\baudience\\b",
+      "\\bcouple\\b",
+      "\\bfamily\\b",
+      "\\bbodies\\b"
+    ]
+  },
+  {
+    "name": "human_body_part",
+    "patterns": [
+      "\\bface\\b",
+      "\\bfaces\\b",
+      "\\bhead\\b",
+      "\\bheads\\b",
+      "\\bhair\\b",
+      "\\bhand\\b",
+      "\\bhands\\b",
+      "\\bfinger\\b",
+      "\\bfingers\\b",
+      "\\barm\\b",
+      "\\barms\\b",
+      "\\bleg\\b",
+      "\\blegs\\b",
+      "\\bfoot\\b",
+      "\\bfeet\\b",
+      "\\beye\\b",
+      "\\beyes\\b",
+      "\\bmouth\\b",
+      "\\bnose\\b",
+      "\\bear\\b",
+      "\\bears\\b",
+      "\\bbody\\b"
+    ]
+  },
+  {
+    "name": "clothing",
+    "patterns": [
+      "\\bshirt\\b",
+      "\\bshirts\\b",
+      "\\bjacket\\b",
+      "\\bjackets\\b",
+      "\\bcoat\\b",
+      "\\bcoats\\b",
+      "\\bpants\\b",
+      "\\bjeans\\b",
+      "\\bshorts\\b",
+      "\\bskirt\\b",
+      "\\bskirts\\b",
+      "\\bdress\\b",
+      "\\bdresses\\b",
+      "\\bsuit\\b",
+      "\\bsuits\\b",
+      "\\buniform\\b",
+      "\\buniforms\\b",
+      "\\brobe\\b",
+      "\\brobes\\b",
+      "\\bgown\\b",
+      "\\bgowns\\b",
+      "\\bsweater\\b",
+      "\\bsweaters\\b",
+      "\\bhoodie\\b",
+      "\\bhoodies\\b",
+      "\\bjersey\\b",
+      "\\bjerseys\\b",
+      "\\bblouse\\b",
+      "\\bclothing\\b",
+      "\\bclothes\\b",
+      "\\boutfit\\b",
+      "\\boutfits\\b",
+      "\\bbikini\\b",
+      "\\bleggings\\b",
+      "\\bvest\\b",
+      "\\btop\\b"
+    ]
+  },
+  {
+    "name": "footwear",
+    "patterns": [
+      "\\bshoe\\b",
+      "\\bshoes\\b",
+      "\\bboot\\b",
+      "\\bboots\\b",
+      "\\bsneaker\\b",
+      "\\bsneakers\\b"
+    ]
+  },
+  {
+    "name": "bags_luggage",
+    "patterns": [
+      "\\bbag\\b",
+      "\\bbags\\b",
+      "\\bhandbag\\b",
+      "\\bhandbags\\b",
+      "\\bbackpack\\b",
+      "\\bbackpacks\\b",
+      "\\bpurse\\b",
+      "\\bpurses\\b",
+      "\\bsuitcase\\b",
+      "\\bsuitcases\\b",
+      "\\bluggage\\b",
+      "\\bbriefcase\\b",
+      "\\bbriefcases\\b",
+      "\\bwallet\\b",
+      "\\bwallets\\b"
+    ]
+  },
+  {
+    "name": "wearable_accessories",
+    "patterns": [
+      "\\bscarf\\b",
+      "\\bscarves\\b",
+      "\\bbelt\\b",
+      "\\bbelts\\b",
+      "\\btie\\b",
+      "\\bties\\b",
+      "\\bwatch\\b",
+      "\\bwatches\\b",
+      "\\bnecklace\\b",
+      "\\bnecklaces\\b",
+      "\\bearring\\b",
+      "\\bearrings\\b",
+      "\\bglove\\b",
+      "\\bgloves\\b"
+    ]
+  },
+  {
+    "name": "head_eyewear",
+    "patterns": [
+      "\\bhat\\b",
+      "\\bhats\\b",
+      "\\bcap\\b",
+      "\\bcaps\\b",
+      "\\bhelmet\\b",
+      "\\bhelmets\\b",
+      "\\bglasses\\b",
+      "\\bsunglasses\\b",
+      "\\bgoggles\\b"
+    ]
+  },
+  {
+    "name": "road_vehicle_personal",
+    "patterns": [
+      "\\bcar\\b",
+      "\\bcars\\b",
+      "\\bautomobile\\b",
+      "\\bautomobiles\\b",
+      "\\bsedan\\b",
+      "\\bsedans\\b",
+      "\\bsuv\\b",
+      "\\btaxi\\b",
+      "\\btaxis\\b",
+      "\\bvehicle\\b",
+      "\\bvehicles\\b"
+    ]
+  },
+  {
+    "name": "road_vehicle_heavy",
+    "patterns": [
+      "\\btruck\\b",
+      "\\btrucks\\b",
+      "\\bpickup\\b",
+      "\\bpickups\\b",
+      "\\bbus\\b",
+      "\\bbuses\\b",
+      "\\bvan\\b",
+      "\\bvans\\b",
+      "\\bcart\\b",
+      "\\bcarts\\b",
+      "\\btractor\\b",
+      "\\btractors\\b"
+    ]
+  },
+  {
+    "name": "vehicle_two_wheel",
+    "patterns": [
+      "\\bbicycle\\b",
+      "\\bbicycles\\b",
+      "\\bbike\\b",
+      "\\bbikes\\b",
+      "\\bmotorcycle\\b",
+      "\\bmotorcycles\\b",
+      "\\bmotorbike\\b",
+      "\\bmotorbikes\\b",
+      "\\bscooter\\b",
+      "\\bscooters\\b"
+    ]
+  },
+  {
+    "name": "watercraft",
+    "patterns": [
+      "\\bboat\\b",
+      "\\bboats\\b",
+      "\\bship\\b",
+      "\\bships\\b",
+      "\\bcanoe\\b",
+      "\\bcanoes\\b",
+      "\\bkayak\\b",
+      "\\bkayaks\\b"
+    ]
+  },
+  {
+    "name": "aircraft",
+    "patterns": [
+      "\\bairplane\\b",
+      "\\bairplanes\\b",
+      "\\bplane\\b",
+      "\\bplanes\\b",
+      "\\baircraft\\b"
+    ]
+  },
+  {
+    "name": "vehicle_rail",
+    "patterns": [
+      "\\btrain\\b",
+      "\\btrains\\b",
+      "\\bsubway\\b",
+      "\\btram\\b"
+    ]
+  },
+  {
+    "name": "animal_pet",
+    "patterns": [
+      "\\bcat\\b",
+      "\\bcats\\b",
+      "\\bdog\\b",
+      "\\bdogs\\b",
+      "\\bpet\\b",
+      "\\bpets\\b",
+      "\\banimal\\b",
+      "\\banimals\\b",
+      "\\bpuppy\\b",
+      "\\bpuppies\\b",
+      "\\bkitten\\b",
+      "\\bkittens\\b"
+    ]
+  },
+  {
+    "name": "farm_animals",
+    "patterns": [
+      "\\bhorse\\b",
+      "\\bhorses\\b",
+      "\\bcow\\b",
+      "\\bcows\\b",
+      "\\bsheep\\b",
+      "\\bgoat\\b",
+      "\\bgoats\\b",
+      "\\bpig\\b",
+      "\\bpigs\\b"
+    ]
+  },
+  {
+    "name": "birds",
+    "patterns": [
+      "\\bbird\\b",
+      "\\bbirds\\b",
+      "\\bchicken\\b",
+      "\\bchickens\\b"
+    ]
+  },
+  {
+    "name": "animal_wild_land",
+    "patterns": [
+      "\\belephant\\b",
+      "\\belephants\\b",
+      "\\bbear\\b",
+      "\\bbears\\b",
+      "\\bzebra\\b",
+      "\\bzebras\\b",
+      "\\bgiraffe\\b",
+      "\\bgiraffes\\b",
+      "\\bdeer\\b",
+      "\\blion\\b",
+      "\\blions\\b",
+      "\\btiger\\b",
+      "\\btigers\\b",
+      "\\bbutterflies\\b",
+      "\\bchimpanzee\\b",
+      "\\bmonkey\\b",
+      "\\bmoose\\b"
+    ]
+  },
+  {
+    "name": "animal_aquatic_small",
+    "patterns": [
+      "\\bfish\\b",
+      "\\bduck\\b",
+      "\\bducks\\b",
+      "\\bbutterfly\\b",
+      "\\binsect\\b",
+      "\\binsects\\b",
+      "\\bwhale\\b",
+      "\\bwhales\\b",
+      "\\bdolphin\\b",
+      "\\bdolphins\\b"
+    ]
+  },
+  {
+    "name": "food_prepared",
+    "patterns": [
+      "\\bfood\\b",
+      "\\bmeal\\b",
+      "\\bmeals\\b",
+      "\\bdish\\b",
+      "\\bdishes\\b",
+      "\\bsnack\\b",
+      "\\bsandwich\\b",
+      "\\bburger\\b",
+      "\\bpizza\\b",
+      "\\bbread\\b",
+      "\\bcake\\b",
+      "\\bdessert\\b",
+      "\\bmeat\\b",
+      "\\begg\\b",
+      "\\beggs\\b",
+      "\\bcheese\\b",
+      "\\bchocolate\\b",
+      "\\bice\\s+cream\\b",
+      "\\bbowl\\b",
+      "\\bbowls\\b",
+      "\\bplate\\b",
+      "\\bplates\\b"
+    ]
+  },
+  {
+    "name": "food_produce",
+    "patterns": [
+      "\\bfruit\\b",
+      "\\bapple\\b",
+      "\\bapples\\b",
+      "\\bbanana\\b",
+      "\\bbananas\\b",
+      "\\borange\\b",
+      "\\boranges\\b",
+      "\\blemon\\b",
+      "\\blemons\\b",
+      "\\bvegetable\\b",
+      "\\bvegetables\\b"
+    ]
+  },
+  {
+    "name": "drink",
+    "patterns": [
+      "\\bdrink\\b",
+      "\\bdrinks\\b",
+      "\\bcoffee\\b",
+      "\\btea\\b",
+      "\\bbeer\\b",
+      "\\bwine\\b",
+      "\\bbottle\\b",
+      "\\bbottles\\b",
+      "\\bcup\\b",
+      "\\bcups\\b",
+      "\\bglass\\b",
+      "\\bglasses\\b"
+    ]
+  },
+  {
+    "name": "furniture_large",
+    "patterns": [
+      "\\btable\\b",
+      "\\btables\\b",
+      "\\bchair\\b",
+      "\\bchairs\\b",
+      "\\bcouch\\b",
+      "\\bcouches\\b",
+      "\\bsofa\\b",
+      "\\bsofas\\b",
+      "\\bbed\\b",
+      "\\bbeds\\b",
+      "\\bdesk\\b",
+      "\\bdesks\\b",
+      "\\bshelf\\b",
+      "\\bshelves\\b",
+      "\\bcabinet\\b",
+      "\\bcabinets\\b",
+      "\\bcounter\\b",
+      "\\bcounters\\b",
+      "\\bdoor\\b",
+      "\\bdoors\\b",
+      "\\bwindow\\b",
+      "\\bwindows\\b"
+    ]
+  },
+  {
+    "name": "furnishing_object",
+    "patterns": [
+      "\\blamp\\b",
+      "\\blamps\\b",
+      "\\bmirror\\b",
+      "\\bmirrors\\b",
+      "\\bclock\\b",
+      "\\bclocks\\b",
+      "\\bbasket\\b",
+      "\\bbaskets\\b",
+      "\\bbox\\b",
+      "\\bboxes\\b",
+      "\\btoy\\b",
+      "\\btoys\\b",
+      "\\bcandle\\b",
+      "\\bcandles\\b",
+      "\\bvase\\b",
+      "\\bvases\\b",
+      "\\bchandelier\\b",
+      "\\bchandeliers\\b"
+    ]
+  },
+  {
+    "name": "tool_device",
+    "patterns": [
+      "\\btool\\b",
+      "\\btools\\b",
+      "\\bhammer\\b",
+      "\\brope\\b",
+      "\\bwire\\b",
+      "\\bpipe\\b",
+      "\\bhose\\b",
+      "\\bladder\\b",
+      "\\bbrush\\b",
+      "\\bpaint\\b",
+      "\\bpainting\\b",
+      "\\bconstruction\\b",
+      "\\bmaterial\\b",
+      "\\bmaterials\\b",
+      "\\bmetal\\b",
+      "\\bwood\\b",
+      "\\bpen\\b",
+      "\\bpencil\\b",
+      "\\bmarker\\b",
+      "\\bcamera\\b",
+      "\\bcameras\\b",
+      "\\bphone\\b",
+      "\\bphones\\b",
+      "\\bcell\\s+phone\\b",
+      "\\bcell\\s+phones\\b",
+      "\\blaptop\\b",
+      "\\blaptops\\b",
+      "\\bcomputer\\b",
+      "\\bcomputers\\b"
+    ]
+  },
+  {
+    "name": "sports_instrument",
+    "patterns": [
+      "\\bskateboard\\b",
+      "\\bsurfboard\\b",
+      "\\bski\\b",
+      "\\bskis\\b",
+      "\\bball\\b",
+      "\\bballs\\b",
+      "\\bracket\\b",
+      "\\bbat\\b",
+      "\\bguitar\\b",
+      "\\bpiano\\b",
+      "\\bdrum\\b",
+      "\\bdrums\\b",
+      "\\bviolin\\b",
+      "\\bcello\\b",
+      "\\bmicrophone\\b",
+      "\\binstrument\\b",
+      "\\binstruments\\b"
+    ]
+  },
+  {
+    "name": "text_document",
+    "patterns": [
+      "\\btext\\b",
+      "\\bword\\b",
+      "\\bwords\\b",
+      "\\bletter\\b",
+      "\\bletters\\b",
+      "\\bnumber\\b",
+      "\\bnumbers\\b",
+      "\\bbook\\b",
+      "\\bbooks\\b",
+      "\\bpage\\b",
+      "\\bpages\\b",
+      "\\bpaper\\b",
+      "\\bcard\\b",
+      "\\bcards\\b",
+      "\\bnotebook\\b",
+      "\\bmagazine\\b",
+      "\\bhandwriting\\b",
+      "\\bdocument\\b"
+    ]
+  },
+  {
+    "name": "sign_display_symbol",
+    "patterns": [
+      "\\bsign\\b",
+      "\\bsigns\\b",
+      "\\blogo\\b",
+      "\\bposter\\b",
+      "\\bbanner\\b",
+      "\\bflag\\b",
+      "\\bsymbol\\b",
+      "\\blabel\\b",
+      "\\bmap\\b",
+      "\\bgraph\\b",
+      "\\bscreen\\b",
+      "\\bdisplay\\b"
+    ]
+  },
+  {
+    "name": "indoor_domestic",
+    "patterns": [
+      "\\broom\\b",
+      "\\brooms\\b",
+      "\\bbedroom\\b",
+      "\\bbathroom\\b",
+      "\\bkitchen\\b",
+      "\\bwall\\b",
+      "\\bwalls\\b",
+      "\\bceiling\\b",
+      "\\bfloor\\b",
+      "\\bfloors\\b",
+      "\\btile\\b",
+      "\\btiles\\b",
+      "\\bcarpet\\b"
+    ]
+  },
+  {
+    "name": "indoor_public",
+    "patterns": [
+      "\\boffice\\b",
+      "\\bclassroom\\b",
+      "\\bhallway\\b",
+      "\\brestaurant\\b",
+      "\\bstore\\b",
+      "\\bshop\\b",
+      "\\bmarket\\b",
+      "\\bmall\\b"
+    ]
+  },
+  {
+    "name": "sky_cloud",
+    "patterns": [
+      "\\bsky\\b",
+      "\\bcloud\\b",
+      "\\bclouds\\b",
+      "\\bsun\\b",
+      "\\bsunset\\b",
+      "\\bmoon\\b"
+    ]
+  },
+  {
+    "name": "weather",
+    "patterns": [
+      "\\bsnow\\b",
+      "\\brain\\b",
+      "\\bfog\\b",
+      "\\bsmoke\\b",
+      "\\bfire\\b"
+    ]
+  },
+  {
+    "name": "water",
+    "patterns": [
+      "\\bwater\\b",
+      "\\briver\\b",
+      "\\blake\\b",
+      "\\bocean\\b",
+      "\\bsea\\b",
+      "\\bpool\\b",
+      "\\bpond\\b",
+      "\\bwave\\b",
+      "\\bwaves\\b",
+      "\\bwaterfall\\b"
+    ]
+  },
+  {
+    "name": "building",
+    "patterns": [
+      "\\bbuilding\\b",
+      "\\bbuildings\\b",
+      "\\bhouse\\b",
+      "\\bhouses\\b",
+      "\\bcabin\\b",
+      "\\bcabins\\b",
+      "\\bchurch\\b",
+      "\\btower\\b",
+      "\\bbridge\\b",
+      "\\bstation\\b",
+      "\\bterminal\\b",
+      "\\bairport\\b",
+      "\\btemple\\b",
+      "\\btemples\\b",
+      "\\bstructure\\b",
+      "\\bstructures\\b",
+      "\\barchitecture\\b",
+      "\\bcity\\b",
+      "\\bcities\\b",
+      "\\burban\\b"
+    ]
+  },
+  {
+    "name": "road",
+    "patterns": [
+      "\\bstreet\\b",
+      "\\broad\\b",
+      "\\bsidewalk\\b",
+      "\\bcrosswalk\\b",
+      "\\bparking\\s+lot\\b",
+      "\\bpath\\b",
+      "\\btrail\\b",
+      "\\byard\\b",
+      "\\bstage\\b",
+      "\\bstadium\\b"
+    ]
+  },
+  {
+    "name": "beach_ground",
+    "patterns": [
+      "\\bbeach\\b",
+      "\\bsand\\b",
+      "\\bdesert\\b",
+      "\\bdune\\b",
+      "\\bground\\b",
+      "\\bdirt\\b",
+      "\\bmud\\b",
+      "\\brock\\b",
+      "\\brocks\\b",
+      "\\bstone\\b",
+      "\\bcliff\\b",
+      "\\bsurface\\b",
+      "\\bisland\\b"
+    ]
+  },
+  {
+    "name": "trees_low_vegetation",
+    "patterns": [
+      "\\btree\\b",
+      "\\btrees\\b",
+      "\\bgrass\\b",
+      "\\bplant\\b",
+      "\\bplants\\b",
+      "\\bleaf\\b",
+      "\\bleaves\\b",
+      "\\bgreenery\\b"
+    ]
+  },
+  {
+    "name": "flowers_ornamental_plants",
+    "patterns": [
+      "\\bflower\\b",
+      "\\bflowers\\b",
+      "\\bgarden\\b",
+      "\\brose\\b",
+      "\\broses\\b",
+      "\\btulip\\b",
+      "\\btulips\\b",
+      "\\bdaisy\\b",
+      "\\bdaisies\\b",
+      "\\bbouquet\\b"
+    ]
+  },
+  {
+    "name": "nature_landscape",
+    "patterns": [
+      "\\bfield\\b",
+      "\\bforest\\b",
+      "\\bpark\\b",
+      "\\bmountain\\b",
+      "\\bmountains\\b",
+      "\\bhill\\b",
+      "\\blandscape\\b"
+    ]
+  },
+  {
+    "name": "undefined_misc",
+    "patterns": [
+      "\\bearth\\b",
+      "\\bglobe\\b",
+      "\\bplanet\\b",
+      "\\bmask\\b",
+      "\\bmasks\\b",
+      "\\bdecoration\\b",
+      "\\bdecorations\\b",
+      "\\bdecorative\\b",
+      "\\bornament\\b",
+      "\\bornaments\\b",
+      "\\bartwork\\b",
+      "\\bart\\b",
+      "\\bsculpture\\b",
+      "\\bsculptures\\b",
+      "\\bstatue\\b",
+      "\\bstatues\\b",
+      "\\bdesign\\b",
+      "\\bdesigns\\b",
+      "\\bpattern\\b",
+      "\\bpatterns\\b",
+      "\\bgraphic\\b",
+      "\\bgraphics\\b",
+      "\\bportrait\\b",
+      "\\bportraits\\b",
+      "\\bpumpkin\\b",
+      "\\bpumpkins\\b",
+      "\\bbaths\\b",
+      "\\btourist\\s+attraction\\b",
+      "\\blandmark\\b",
+      "\\batmosphere\\b",
+      "\\bstyle\\b",
+      "\\bbackground\\b",
+      "\\bbackdrop\\b",
+      "\\bsilhouette\\b",
+      "\\bsilhouettes\\b",
+      "\\bskull\\b",
+      "\\bskulls\\b",
+      "\\bgear\\b",
+      "\\bgears\\b",
+      "\\bcog\\b",
+      "\\bcogs\\b"
+    ]
+  }
+]
