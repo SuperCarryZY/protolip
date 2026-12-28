@@ -1,66 +1,61 @@
-# ProtoLIP K39 training
+# ProtoLIP
 
-This directory contains the training-only release for the ProtoLIP K39 main
-model. It excludes K23, component ablations, public-backbone transfer, and
-evaluation scripts.
+[Paper on arXiv](https://arxiv.org/abs/2609.16284) · *From Sentence-Level to Object-Level Evidence Disentanglement*
 
-## Main configuration
+When a vision–language model matches a caption to an image, which regions support each object in the caption? ProtoLIP uses the text query to separate evidence for the target object from nearby objects and background cues. It computes the image–text score directly from localized prototypes, so each contribution can be traced to a semantic family, a prototype, and an image region.
 
-- Frozen ItemizedCLIP backbone
-- 39 semantic families and 512 total prototypes
-- Direct prototype-mediated training with no knowledge distillation
-- Area loss: weight 1.5, tolerated area 0.14
-- Pairwise overlap loss: weight 0.25, min-overlap margin 0.20
-- Batch size 256 with four-step gradient accumulation (effective batch 1024)
-- 6,000 optimization steps, seed 1713
+This repository contains the training code for the main model. It includes internal validation on a held-out split. The paper’s out-of-distribution benchmarks, ablation experiments, and backbone transfer experiments are outside the scope of this release.
 
-The launcher reproduces the configuration stored in the completed main-model
-`summary.json`. Training writes `strong_checkpoint.pt`, `history.json`, and
-`summary.json` to the requested output directory. An existing compatible
-checkpoint is resumed automatically.
+## Setup
 
-## Required inputs
-
-1. An Itemized-CC0.3M JSONL manifest. Each row must contain `image`, `queries`,
-   and optionally `source_key`.
-2. The frozen ItemizedCLIP checkpoint.
-3. The ItemizedCLIP source tree. By default it is expected at
-   `<repo-root>/official/ItemizedCLIP/2D_images_Tasks/src`.
-
-Image paths in the manifest may be absolute or relative to the manifest.
-Feature shards are extracted automatically when `--feature-dir` is empty.
-
-## Run
+Install the training dependencies from the repository root.
 
 ```bash
-python release/protolip_k39_training/train_k39.py \
-  --repo-root /path/to/repository \
+python -m pip install -r requirements.txt
+```
+
+You will also need the [ItemizedCLIP source tree](https://github.com/MLNeurosurg/ItemizedCLIP), its pretrained checkpoint, and an Itemized-CC0.3M manifest in JSONL format. Each line should contain an image path and a list of queries. The `source_key` field is optional. Relative image paths resolve from the manifest directory.
+
+```json
+{"image": "images/boat.jpg", "queries": ["a boat", "a boat on a lake"]}
+```
+
+## Training
+
+Run the launcher from the root of this repository. Replace the example paths with your local paths.
+
+```bash
+python train_k39.py \
+  --repo-root . \
+  --itemizedclip-src /path/to/ItemizedCLIP/2D_images_Tasks/src \
   --manifest /path/to/query_manifest.jsonl \
   --checkpoint /path/to/itemizedclip_natural.pt \
   --feature-dir /path/to/features \
   --output-dir /path/to/output
 ```
 
-Use `--force-extract` to rebuild feature shards and `--dry-run` to print the
-resolved training command without starting training. The included
-`submit_loni_gpu4.sbatch` is the corresponding LONI template.
+Add `--dry-run` to inspect the training command. The launcher extracts feature shards on the first run. Use `--force-extract` to rebuild them.
 
-## Code layout
+Training writes `strong_checkpoint.pt`, `history.json`, and `summary.json` to the output directory. The trainer resumes from a compatible checkpoint automatically. Use a new output directory to start a fresh run.
 
-- `train_k39.py`: small reproducible launcher with the main K39 settings.
-- `src/train_natural_full_sharded_prototypes.py`: sharded feature extraction,
-  training loop, checkpointing, and distributed support.
-- `src/train_natural_strong_prototypes.py`: ProtoLIP module, routing, and
-  spatial regularizers.
-- `src/validate_intrinsic_prototype_skeleton.py`: frozen ItemizedCLIP loading
-  and shared feature utilities.
-- `taxonomy/concept_patterns_k39.json`: the exact K39 routing dictionary used
-  by this training configuration.
+For Slurm, adapt the account, paths, and launcher location in [the LONI template](submit_loni_gpu4.sbatch) to your environment.
 
-## Taxonomy provenance
+## Default configuration
 
-The bundled K39 file is the exact same-vocabulary K39 dictionary used by the
-existing main checkpoint. Its source audit labels it as a coverage/sensitivity
-probe derived from a partial DeepSeek extraction, not as a completed
-open-corpus taxonomy. Preserve that qualification when describing this
-artifact publicly.
+| Setting | Value |
+| --- | --- |
+| Backbone | Frozen ItemizedCLIP |
+| Prototype layer | 512 prototypes across 39 semantic families |
+| Training objective | Direct image–text matching through prototypes, without knowledge distillation |
+| Area loss | Weight 1.5, tolerated area 0.14 |
+| Pairwise overlap loss | Weight 0.25, minimum-overlap margin 0.20 |
+| Batch size | 256 per GPU, 4 gradient accumulation steps |
+| Optimization | 6,000 steps, seed 1713 |
+
+## Implementation
+
+- [Training loop](src/train_natural_full_sharded_prototypes.py) handles feature shards, distributed training, and checkpoints.
+- [Prototype model](src/train_natural_strong_prototypes.py) implements routing and spatial regularization.
+- [Feature utilities](src/validate_intrinsic_prototype_skeleton.py) load ItemizedCLIP and extract visual and textual features.
+
+The [routing dictionary](taxonomy/concept_patterns_k39.json) matches the one used for the main checkpoint. The [source audit](taxonomy/concept_patterns_k39.audit.json) documents its scope. It was built from a partial DeepSeek extraction to study coverage and sensitivity and does not cover the full corpus.
